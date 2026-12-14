@@ -52,7 +52,7 @@ int main()
         break;
          
         default:
-        cout<<"Invalid operator";
+        cout<<"Invalid operator, enter again ";
         break;
     }
 }
