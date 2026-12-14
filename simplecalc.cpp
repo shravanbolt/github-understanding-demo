@@ -6,7 +6,7 @@ void addition(int a,int b)
 }
 void subtract(int a,int b)
 {
-    cout<<"Difference is:"<<a-b;
+    cout<<"Difference is:"<<a-b<<"\n";
 }
 void multiply(int a,int b)
 {
